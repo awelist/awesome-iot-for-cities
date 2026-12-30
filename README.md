@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for municipal IoT networks, smart city sensor platforms, urban environmental telemetry, smart lighting, and municipal asset monitoring.
 
 Internet of Things (IoT) technologies for cities connect municipal sensor arrays, low-power wide-area networks (LPWAN), intelligent traffic monitors, and environmental sampling nodes to improve urban operations, resource management, and citizen services. This list is intended for smart city architects, IoT engineers, municipal software developers, and urban technology managers.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -64,10 +64,10 @@ Sensor hardware designs, data ingestion pipelines, and alert engines for trackin
 
 ## Related Awesome Lists
 
-- [Awesome Digital Twins for Cities](https://github.com/brandonhimpfen/awesome-digital-twins-cities) — Urban digital twins, 3D city modeling, and smart infrastructure visualization.
-- [Awesome Energy & Smart Grids](https://github.com/brandonhimpfen/awesome-energy-smart-grids) — Smart grid technology, energy management systems, and SCADA monitoring.
-- [Awesome Infrastructure Monitoring](https://github.com/brandonhimpfen/awesome-infrastructure-monitoring) — Metrics collection engines, log management, and system health alert pipelines.
-- [Awesome Geospatial & GIS](https://github.com/brandonhimpfen/awesome-geospatial-gis) — Geographic information systems tools, spatial processing libraries, and spatial databases.
+- [Awesome Digital Twins for Cities](https://github.com/awelist/awesome-digital-twins-cities) — Urban digital twins, 3D city modeling, and smart infrastructure visualization.
+- [Awesome Energy & Smart Grids](https://github.com/awelist/awesome-energy-smart-grids) — Smart grid technology, energy management systems, and SCADA monitoring.
+- [Awesome Infrastructure Monitoring](https://github.com/awelist/awesome-infrastructure-monitoring) — Metrics collection engines, log management, and system health alert pipelines.
+- [Awesome Geospatial & GIS](https://github.com/awelist/awesome-geospatial-gis) — Geographic information systems tools, spatial processing libraries, and spatial databases.
 
 ## Contribute
 
